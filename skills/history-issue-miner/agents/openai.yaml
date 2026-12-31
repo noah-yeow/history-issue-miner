@@ -1,0 +1,6 @@
+interface:
+  display_name: "History Issue Miner"
+  short_description: "Mine local AI logs & Git rework into an incremental SQLite issue DB"
+  default_prompt: "Use $history-issue-miner to run Step 0 dynamic discovery of local AI logs, Git repos, and review notes on this machine, confirm the source manifest with the user, build or incrementally update one private SQLite issue database with 100% coverage conservation and entity-preserving redaction, and optionally export spoiler-free cases for honest-eval."
+policy:
+  allow_implicit_invocation: true

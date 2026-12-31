@@ -1,0 +1,6 @@
+interface:
+  display_name: "历史问题挖掘库 (ZH)"
+  short_description: "探查本机 AI 日志与 Git 返工，沉淀增量 SQLite 问题库并导出无剧透回测题"
+  default_prompt: "使用 $history-issue-miner-zh 先执行第 0 步只读探查本机 AI 工具日志、Git 仓库和评审记录并请用户确认清单，再用 100% 覆盖守恒与本地实体保真脱敏建立或增量更新唯一本机 SQLite 历史问题总库，并可按需导出无剧透题库给 honest-eval。"
+policy:
+  allow_implicit_invocation: true

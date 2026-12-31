@@ -1,0 +1,62 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-01-01T00:00:00Z",
+  "watermark_cutoff": null,
+  "sealed_patterns": [
+    "CONFIDENTIAL_PROJECT_TOKEN"
+  ],
+  "sources": [
+    {
+      "name": "claude_code_default",
+      "kind": "claude_code",
+      "path": "~/.claude/projects",
+      "enabled": true,
+      "estimated_files": 42,
+      "estimated_bytes": 12500000
+    },
+    {
+      "name": "codex_sessions",
+      "kind": "codex",
+      "path": "~/.codex/sessions",
+      "enabled": true,
+      "estimated_files": 18,
+      "estimated_bytes": 4800000
+    },
+    {
+      "name": "git_repo:my-app",
+      "kind": "git_repo",
+      "path": "~/projects/my-app",
+      "enabled": true,
+      "estimated_files": 120,
+      "estimated_bytes": 0
+    },
+    {
+      "name": "review_docs",
+      "kind": "review_doc",
+      "path": "~/projects/my-app/reviews",
+      "enabled": false,
+      "estimated_files": 8,
+      "estimated_bytes": 45000
+    },
+    {
+      "name": "issue_notes",
+      "kind": "notes",
+      "path": "~/projects/ISSUES.md",
+      "enabled": false,
+      "estimated_files": 1,
+      "estimated_bytes": 8200
+    }
+  ],
+  "unreadable_boundaries": [
+    {
+      "name": "encrypted_desktop_caches",
+      "path": "OS Keychain-encrypted chat app caches",
+      "reason": "Encrypted local cache; never decrypted or bypassed."
+    },
+    {
+      "name": "cloud_web_chats",
+      "path": "Browser-only web chat histories",
+      "reason": "Not on local disk; export manually if incremental merge is desired."
+    }
+  ]
+}
